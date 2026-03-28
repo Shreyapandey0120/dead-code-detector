@@ -1,0 +1,40 @@
+{
+  "tokens": [
+    {"type":"KEYWORD","lexeme":"int","line":1,"col":1},
+    {"type":"IDENTIFIER","lexeme":"x","line":1,"col":5},
+    {"type":"OPERATOR","lexeme":"=","line":1,"col":7},
+    {"type":"NUMBER","lexeme":"1","line":1,"col":9},
+    {"type":"OPERATOR","lexeme":";","line":1,"col":10},
+    {"type":"KEYWORD","lexeme":"return","line":2,"col":1},
+    {"type":"IDENTIFIER","lexeme":"x","line":2,"col":8},
+    {"type":"OPERATOR","lexeme":";","line":2,"col":9},
+    {"type":"IDENTIFIER","lexeme":"x","line":3,"col":1},
+    {"type":"OPERATOR","lexeme":"=","line":3,"col":3},
+    {"type":"NUMBER","lexeme":"2","line":3,"col":5},
+    {"type":"OPERATOR","lexeme":";","line":3,"col":6},
+    {"type":"IDENTIFIER","lexeme":"x","line":4,"col":1},
+    {"type":"OPERATOR","lexeme":"=","line":4,"col":3},
+    {"type":"NUMBER","lexeme":"3","line":4,"col":5},
+    {"type":"OPERATOR","lexeme":";","line":4,"col":6},
+    {"type":"EOF","lexeme":"<eof>","line":5,"col":1}
+  ],
+  "syntax_errors": [
+  ],
+  "tac": [
+    "x = 1",
+    "return x",
+    "x = 2",
+    "x = 3"
+  ],
+  "issues": [
+    "DEAD_CODE: statement 3 is unreachable after return.",
+    "DEAD_CODE: statement 4 is unreachable after return."
+  ],
+  "metrics": {
+    "num_lexical_errors": 0,
+    "num_syntax_errors": 0,
+    "num_issues": 2,
+    "num_tac_lines": 4,
+    "num_tokens": 17
+  }
+}

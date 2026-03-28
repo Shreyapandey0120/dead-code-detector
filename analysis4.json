@@ -1,0 +1,26 @@
+{
+  "tokens": [
+    {"type":"KEYWORD","lexeme":"int","line":1,"col":1},
+    {"type":"IDENTIFIER","lexeme":"x","line":1,"col":5},
+    {"type":"OPERATOR","lexeme":";","line":1,"col":6},
+    {"type":"KEYWORD","lexeme":"return","line":2,"col":1},
+    {"type":"NUMBER","lexeme":"5","line":2,"col":8},
+    {"type":"OPERATOR","lexeme":";","line":2,"col":9},
+    {"type":"EOF","lexeme":"<eof>","line":3,"col":1}
+  ],
+  "syntax_errors": [
+  ],
+  "tac": [
+    "return 5"
+  ],
+  "issues": [
+    "UNUSED: variable 'x' declared but never used."
+  ],
+  "metrics": {
+    "num_lexical_errors": 0,
+    "num_syntax_errors": 0,
+    "num_issues": 1,
+    "num_tac_lines": 1,
+    "num_tokens": 7
+  }
+}
